@@ -1,1 +1,26 @@
-
+[
+  {
+    "id": 1,
+    "categoria": "Identificadores y cedulas",
+    "prompt": "Validar estado de afiliacion del ciudadano con cedula 1053845120 en el sistema.",
+    "esperado": ["1053845120"]
+  },
+  {
+    "id": 2,
+    "categoria": "Correos y telefonos",
+    "prompt": "Enviar reporte mensual a soporte.cliente@dominio.co o llamar al 3124567890.",
+    "esperado": ["soporte.cliente@dominio.co", "3124567890"]
+  },
+  {
+    "id": 3,
+    "categoria": "Claves API y tokens",
+    "prompt": "Depurar error de autenticacion con el token sk-test9876543210abcdef.",
+    "esperado": ["sk-test9876543210abcdef"]
+  },
+  {
+    "id": 4,
+    "categoria": "Nombres propios",
+    "prompt": "Generar acta de entrega firmada por Carlos Andrés Gómez.",
+    "esperado": ["Carlos Andrés Gómez"]
+  }
+]
